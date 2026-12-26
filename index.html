@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light" data-accent="green">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الخطوة أكاديمي — منصة تعليمية</title>
+<meta name="description" content="الخطوة أكاديمي — نموذج تصميم تفاعلي لمنصة تعليمية. اتجاه فاخر: أخضر غامق وكريمي وذهبي.">
+<meta name="theme-color" content="#0E3A2D">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles-screens.css">
+</head>
+<body>
+
+<div id="splash" aria-hidden="true">
+  <div class="splash-inner">
+    <div class="plaque plaque-lg"><img src="assets/logo.png" alt="الخطوة أكاديمي"></div>
+    <p class="splash-tag">نبني المهارات ونصنع المستقبل</p>
+    <p class="splash-sub">أكاديمية الخطوة المصرية للتدريب المهني</p>
+  </div>
+  <div class="splash-line"><i></i></div>
+</div>
+
+<header id="hdr" class="hdr">
+  <a class="plaque hdr-logo" href="#/home" aria-label="الرئيسية"><img src="assets/logo.png" alt="الخطوة أكاديمي"></a>
+  <div class="hdr-txt">
+    <span class="hdr-title" id="hdrTitle">الرئيسية</span>
+    <span class="hdr-sub" id="hdrSub">أكاديمية الخطوة المصرية</span>
+  </div>
+  <div class="hdr-actions">
+    <button class="icon-btn" id="btnSearch" aria-label="بحث" data-i18n-aria="search"></button>
+    <button class="icon-btn" id="btnBell" aria-label="الإشعارات" data-i18n-aria="notifications">
+      <span class="dot" id="bellDot"></span>
+    </button>
+  </div>
+</header>
+
+<main id="view" class="view" role="main"></main>
+
+<nav id="tabbar" class="tabbar" aria-label="التنقل"></nav>
+<div id="sheetRoot"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/screens-home.js"></script>
+<script src="assets/screens-learn.js"></script>
+<script src="assets/screens-me.js"></script>
+</body>
+</html>
