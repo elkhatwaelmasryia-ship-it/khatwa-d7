@@ -538,3 +538,10 @@
 .pm-radio{width:22px;height:22px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;flex:none;color:transparent}
 .pm-radio.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .pm-radio svg{width:13px;height:13px;stroke-width:2.6}
+.chart .cb i{width:66%;align-self:center}
+.crow .art .art-ico svg{width:30px;height:30px}
+.list-row .lr-title,.list-row .lr-sub{display:block}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.rating svg{fill:currentColor;stroke:none}
+.chips{-webkit-mask-image:linear-gradient(to left,#000 88%,transparent 100%);mask-image:linear-gradient(to left,#000 88%,transparent 100%)}
+.cats,.filters{-webkit-mask-image:linear-gradient(to left,#000 88%,transparent 100%);mask-image:linear-gradient(to left,#000 88%,transparent 100%)}

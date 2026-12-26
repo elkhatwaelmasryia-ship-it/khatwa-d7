@@ -156,7 +156,7 @@ function screenWallet() {
       ${DB.transactions.map(x => `<div class="tx">
         <span class="t-ico">${svg(x.plus ? "plus" : "wallet")}</span>
         <span class="t-t">${esc(x.t)}<span>${esc(x.d)} · ${esc(x.time)}</span></span>
-        <span class="amt ${x.plus ? "plus" : "minus"}">${x.plus ? "+" : ""}${Math.abs(x.amt).toLocaleString("en-US")} ج.م</span>
+        <span class="amt ${x.plus ? "plus" : "minus"}"><span class="ltr">${x.plus ? "+" : "−"}${Math.abs(x.amt).toLocaleString("en-US")}</span> ج.م</span>
       </div>`).join("")}
     </div>
   </section>
@@ -249,11 +249,11 @@ function screenSupport() {
     </div>
   <div class="card card-flush" style="margin-top:12px">
     <a class="list-row" href="tel:${DB.meta.support.replace(/\s/g, "")}"><span class="lr-ico">${svg("phone")}</span>
-      <span class="grow"><span class="lr-title">${esc(t("sup.call"))}</span><span class="lr-sub">${esc(DB.meta.support)}</span></span>${svg("chevL")}</a>
+      <span class="grow"><span class="lr-title">${esc(t("sup.call"))}</span><span class="lr-sub ltr">${esc(DB.meta.support)}</span></span>${svg("chevL")}</a>
     <a class="list-row" href="https://wa.me/${DB.meta.supportWa}" target="_blank" rel="noopener"><span class="lr-ico">${svg("whatsapp")}</span>
       <span class="grow"><span class="lr-title">${esc(t("sup.wa"))}</span><span class="lr-sub">رد سريع خلال ساعات العمل</span></span>${svg("chevL")}</a>
     <a class="list-row" href="mailto:${DB.meta.mail}"><span class="lr-ico">${svg("mail")}</span>
-      <span class="grow"><span class="lr-title">${esc(t("sup.mail"))}</span><span class="lr-sub">${esc(DB.meta.mail)}</span></span>${svg("chevL")}</a>
+      <span class="grow"><span class="lr-title">${esc(t("sup.mail"))}</span><span class="lr-sub ltr">${esc(DB.meta.mail)}</span></span>${svg("chevL")}</a>
   </div>
   <section class="sect">
     <div class="sect-head"><h2 class="sect-title">${esc(t("sup.faq"))}</h2></div>

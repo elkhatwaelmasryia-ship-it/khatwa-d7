@@ -139,7 +139,7 @@ const I18N = {
   "set.reset": ["استعادة الإعدادات الافتراضية", "Reset to defaults"],
 
   "sup.title": ["الدعم والمساعدة", "Support"],
-  "sup.sub": ["فريق المنصة متاح من السبت للخميس، 9ص — 4م.", "Team available Sat–Thu, 9am–4pm."],
+  "sup.sub": ["فريق المنصة متاح من السبت للخميس، من 9 صباحًا إلى 4 عصرًا.", "Team available Sat–Thu, 9am–4pm."],
   "sup.call": ["اتصال", "Call"],
   "sup.wa": ["واتساب", "WhatsApp"],
   "sup.mail": ["بريد", "Email"],

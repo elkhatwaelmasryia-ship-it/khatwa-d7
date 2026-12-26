@@ -28,7 +28,7 @@ function screenCourses(params) {
             <div class="sc-foot">${priceHTML(c.price)}${ratingHTML(c)}</div>
           </div></article>`).join("")}</div>`
       : `<div class="clist">${list.map(c => `<article class="crow" data-href="#/course/${c.id}">
-          ${artHTML(c, "art-16x10", { bm: false })}
+          ${artHTML(c, "art-16x10", { bm: false, tag: false })}
           <div class="crow-body">
             <h3>${esc(c.title)}</h3>
             <span class="tiny muted">${esc((teacherOf(c.teacherId) || {}).name || "")} · ${lessonCount(c)} ${esc(t("st.lesson"))}</span>
@@ -255,7 +255,7 @@ function screenLesson(params) {
         <button class="btn btn-primary btn-sm" id="sendRate">${esc(t("btn.send"))}</button>
       </div>`,
     support: `<div class="card card-flush">
-        <a class="list-row" href="tel:${DB.meta.support.replace(/\s/g, "")}"><span class="lr-ico">${svg("phone")}</span><span class="grow"><span class="lr-title">${esc(t("sup.call"))}</span><span class="lr-sub">${esc(DB.meta.support)}</span></span>${svg("chevL")}</a>
+        <a class="list-row" href="tel:${DB.meta.support.replace(/\s/g, "")}"><span class="lr-ico">${svg("phone")}</span><span class="grow"><span class="lr-title">${esc(t("sup.call"))}</span><span class="lr-sub ltr">${esc(DB.meta.support)}</span></span>${svg("chevL")}</a>
         <a class="list-row" href="https://wa.me/${DB.meta.supportWa}" target="_blank" rel="noopener"><span class="lr-ico">${svg("whatsapp")}</span><span class="grow"><span class="lr-title">${esc(t("sup.wa"))}</span><span class="lr-sub">رد خلال ساعات العمل</span></span>${svg("chevL")}</a>
         <a class="list-row" href="#/support"><span class="lr-ico">${svg("headset")}</span><span class="grow"><span class="lr-title">${esc(t("sup.title"))}</span><span class="lr-sub">الأسئلة الشائعة والمساعدة</span></span>${svg("chevL")}</a>
       </div>`
@@ -496,7 +496,7 @@ function screenTeacher(params) {
       <div class="sect-head"><h2 class="sect-title">كورسات المحاضر</h2><span class="small muted">${cs.length}</span></div>
       <div class="clist">
         ${cs.length ? cs.map(c => `<article class="crow" data-href="#/course/${c.id}">
-          ${artHTML(c, "art-16x10", { bm: false })}
+          ${artHTML(c, "art-16x10", { bm: false, tag: false })}
           <div class="crow-body"><h3>${esc(c.title)}</h3>
             <span class="tiny muted">${esc(c.level)} · ${lessonCount(c)} ${esc(t("st.lesson"))}</span>
             <div class="crow-foot">${priceHTML(c.price)}${ratingHTML(c)}</div>
