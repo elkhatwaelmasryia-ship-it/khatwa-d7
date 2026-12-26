@@ -26,7 +26,8 @@ const DB = {
     { id: "sec", name: "ثانوي" },
     { id: "code", name: "برمجة" },
     { id: "lang", name: "لغات" },
-    { id: "self", name: "تطوير ذاتي" }
+    { id: "self", name: "تطوير ذاتي" },
+    { id: "biz", name: "إدارة أعمال" }
   ],
 
   teachers: [
@@ -35,7 +36,8 @@ const DB = {
     { id: "t3", name: "م. سارة عبد الله", title: "الفيزياء", tag: "ثانوي", courses: 5, students: 3120, rating: 4.9, initials: "س", bio: "ماجستير في الفيزياء التطبيقية، شرح مبني على الفهم لا الحفظ، مع تدريبات على أسئلة الامتحان.", grades: ["الثاني الثانوي", "الثالث الثانوي"] },
     { id: "t4", name: "د. كريم مصطفى", title: "الكيمياء", tag: "ثانوي", courses: 3, students: 1940, rating: 4.7, initials: "ك", bio: "دكتوراه كيمياء عضوية، متخصص في منهج الثانوية العامة والمراجعات النهائية.", grades: ["الثالث الثانوي"] },
     { id: "t5", name: "م. يوسف حسن", title: "البرمجة وعلوم الحاسب", tag: "برمجة", courses: 4, students: 860, rating: 4.8, initials: "ي", bio: "مهندس برمجيات، يدرّس Python وقواعد البيانات بأسلوب عملي ومشاريع صغيرة.", grades: ["مبتدئ", "متوسط"] },
-    { id: "t6", name: "أ. هبة سمير", title: "اللغة الإنجليزية", tag: "لغات", courses: 3, students: 1450, rating: 4.9, initials: "ه", bio: "محادثة وإعداد لاختبارات IELTS، أسلوب تفاعلي يعتمد على الاستماع والتطبيق.", grades: ["مبتدئ", "متوسط"] }
+    { id: "t6", name: "أ. هبة سمير", title: "اللغة الإنجليزية", tag: "لغات", courses: 3, students: 1450, rating: 4.9, initials: "ه", bio: "محادثة وإعداد لاختبارات IELTS، أسلوب تفاعلي يعتمد على الاستماع والتطبيق.", grades: ["مبتدئ", "متوسط"] },
+    { id: "t7", name: "أ. محمود عبد الرحمن", title: "المحاسبة وإدارة الأعمال", tag: "إدارة أعمال", courses: 3, students: 1120, rating: 4.7, initials: "ح", bio: "محاسب قانوني ومحاضر إدارة أعمال، يشرح القوائم المالية والتكاليف بحالات عملية من السوق المصري.", grades: ["مبتدئ", "متوسط"] },
   ],
 
   courses: [
@@ -122,7 +124,7 @@ const DB = {
       reviewsList: [{ n: "هبة ن.", s: 5, t: "أول مرة أتكلم إنجليزي من غير خوف.", d: "قبل 10 أيام" }]
     },
     {
-      id: "c7", title: "إدارة الأعمال والمحاسبة المالية", teacherId: "t1", cat: "code", tag: "إدارة",
+      id: "c7", title: "إدارة الأعمال والمحاسبة المالية", teacherId: "t7", cat: "biz", tag: "إدارة",
       price: 720, was: 0, rating: 4.6, reviews: 64, students: 430, hours: 11, level: "مبتدئ",
       art: "art-d", icon: "briefcase",
       desc: "مبادئ إدارة المشروعات والمحاسبة المالية: القوائم المالية، التكاليف، واتخاذ القرار.",
@@ -219,3 +221,6 @@ function allLessons(c) {
   return out;
 }
 function money(n) { return n === 0 ? "مجاني" : n.toLocaleString("en-US") + " ج.م"; }
+
+// keep each teacher's course count in step with the catalogue
+DB.teachers.forEach(tc => { tc.courses = DB.courses.filter(c => c.teacherId === tc.id).length; });

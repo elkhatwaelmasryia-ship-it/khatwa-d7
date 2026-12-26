@@ -236,7 +236,7 @@ function screenLesson(params) {
     attachments: `<div class="card card-flush">
         ${[["ملخص الدرس", "PDF · 2.4 ميجا", "file"], ["شرائح العرض", "PDF · 5.1 ميجا", "file"], ["ورقة تمارين", "DOCX · 320 كيلو", "note"]]
           .map(f => `<button class="attach" data-soon><span class="at-ico">${svg(f[2])}</span>
-            <span class="at-t"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></span>${svg("download")}</button>`).join("")}
+            <span class="at-t"><b>${esc(f[0])}</b><span class="ltr">${esc(f[1])}</span></span>${svg("download")}</button>`).join("")}
       </div>`,
     quiz: `<div class="card card-pad">
         <div class="row between"><div><b style="font-family:var(--ff-d);font-size:16px">${esc(DB.quiz.title)}</b>
